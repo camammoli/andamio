@@ -1,5 +1,7 @@
 # Andamio
 
+> Repositorio espejado: [GitHub](https://github.com/camammoli/andamio) · [Codeberg](https://codeberg.org/camammoli/andamio). Se publica en los dos a la vez.
+
 Juego de plataformas en una bodega mendocina: el peón sube el andamio, piso por piso, esquivando las damajuanas que patea el chivo, hasta tocar la campana.
 
 ![Andamio](docs/img/juego.png)
